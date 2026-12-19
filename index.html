@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fakturace – aplikace pro vystavování a archivaci faktur</title>
+<meta name="description" content="Fakturace je aplikace pro Windows pro vystavování a archivaci faktur se zálohou na Google Disk.">
+<link rel="icon" type="image/png" href="ikona.png">
+<!-- sem vložte ověřovací značku z Google Search Console, pokud zvolíte ověření značkou HTML -->
+<style>
+  :root { --modra: #0f4c81; --modra-tmava: #0b3a63; --text: #1e293b; --slaby: #64748b; --okraj: #d6dde6; }
+  body { margin: 0; background: #f4f6f9; color: var(--text); font: 16px/1.6 'Segoe UI', system-ui, -apple-system, sans-serif; }
+  header { background: linear-gradient(180deg, #16609e, var(--modra-tmava)); color: #fff; }
+  .hlava { max-width: 760px; margin: 0 auto; padding: 36px 24px; display: flex; align-items: center; gap: 22px; }
+  .hlava img { width: 88px; height: 88px; flex-shrink: 0; }
+  .hlava h1 { margin: 0; font-size: 32px; }
+  .hlava p { margin: 4px 0 0; color: #d5e3f2; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 24px 48px; }
+  section { background: #fff; border: 1px solid var(--okraj); border-radius: 10px; padding: 22px 30px; margin-bottom: 22px; }
+  h2 { color: var(--modra); font-size: 19px; margin: 0 0 8px; }
+  ul { padding-left: 22px; margin: 6px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--modra); }
+  code { background: #eef2f7; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  @media (max-width: 560px) {
+    .hlava { flex-direction: column; align-items: flex-start; gap: 12px; padding: 24px 18px; }
+    .hlava img { width: 64px; height: 64px; }
+    .hlava h1 { font-size: 26px; }
+    main { padding: 18px 12px 36px; }
+    section { padding: 18px 18px; }
+  }
+  code { overflow-wrap: anywhere; }
+  footer { max-width: 760px; margin: 0 auto; padding: 0 24px 40px; color: var(--slaby); font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="hlava">
+    <img src="ikona.png" alt="Ikona aplikace Fakturace">
+    <div>
+      <h1>Fakturace</h1>
+      <p>Aplikace pro Windows pro vystavování a archivaci faktur</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section lang="cs">
+  <h2>O aplikaci</h2>
+  <p>Fakturace je desktopová aplikace pro živnostníky. Slouží k vystavování faktur s QR platbou, archivaci faktur v PDF a evidenci odběratelů a ceníku. Data se ukládají na počítači uživatele. Aplikace funguje i bez internetu.</p>
+  <ul>
+    <li>vystavení faktury s QR kódem pro platbu a uložením PDF do archivu,</li>
+    <li>archiv faktur, sledování úhrad, adresář odběratelů s načtením údajů z registru ARES,</li>
+    <li>odeslání faktury e-mailem,</li>
+    <li>automatické zálohy na jiný disk nebo do vlastního Google Disku uživatele a obnova dat.</li>
+  </ul>
+
+  <h2 style="margin-top:22px">Proč aplikace žádá přístup k účtu Google</h2>
+  <p>Připojení účtu Google je dobrovolné a slouží jen k <strong>zálohování dat do Google Disku uživatele</strong>. Aplikace žádá jediné oprávnění <code>drive.file</code>, takže pracuje pouze se soubory, které sama vytvořila: ukládá do složky „Fakturace – zálohy“ zálohy databáze a PDF faktur a při obnově je z ní stahuje. K ostatním souborům na Disku přístup nemá a autorovi aplikace se žádná data neodesílají.</p>
+  <p>Podrobnosti: <a href="zasady-ochrany-soukromi.html">Zásady ochrany soukromí</a></p>
+</section>
+
+<section lang="en">
+  <h2>About (English)</h2>
+  <p>Fakturace is a Windows desktop application for self-employed people to issue invoices with QR payment codes, archive invoices as PDF files and keep customer and price lists. Data is stored on the user’s computer and the application works offline.</p>
+  <p><strong>Why Google account access is requested:</strong> connecting a Google account is optional and is used only to <strong>back up data to the user’s own Google Drive</strong>. The application requests the single <code>drive.file</code> scope, so it can only access files it created itself. It uploads database backups and invoice PDFs to a “Fakturace – zálohy” folder and downloads them when restoring. It cannot access any other files, and no data is sent to the developer.</p>
+  <p>Details: <a href="zasady-ochrany-soukromi.html#en">Privacy Policy</a></p>
+</section>
+</main>
+
+<footer>
+  Fakturace · Roman Kučaba, IČO 87422948 · <a href="mailto:kucaba.roman@gmail.com">kucaba.roman@gmail.com</a> ·
+  <a href="zasady-ochrany-soukromi.html">Zásady ochrany soukromí / Privacy Policy</a>
+</footer>
+</body>
+</html>
