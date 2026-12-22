@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokladna Květiny – pokladní aplikace pro Android</title>
+<meta name="description" content="Pokladna Květiny je pokladní aplikace pro Android pro malou prodejnu se zálohou na Google Disk.">
+<link rel="icon" type="image/png" href="ikona.png">
+<style>
+  :root { --zelena: #2a6f2a; --text: #1f2a1f; --slaby: #5f6b5f; --okraj: #d5dfd5; }
+  body { margin: 0; background: #f4f7f4; color: var(--text); font: 16px/1.6 'Segoe UI', system-ui, -apple-system, sans-serif; }
+  header { background: linear-gradient(180deg, #2f7d2f, #1f551f); color: #fff; }
+  .hlava { max-width: 760px; margin: 0 auto; padding: 36px 24px; display: flex; align-items: center; gap: 22px; }
+  .hlava img { width: 88px; height: 88px; flex-shrink: 0; border-radius: 18px; }
+  .hlava h1 { margin: 0; font-size: 32px; line-height: 1.2; }
+  .hlava p { margin: 4px 0 0; color: #dcebdc; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 24px 24px; }
+  section { background: #fff; border: 1px solid var(--okraj); border-radius: 10px; padding: 22px 30px; margin-bottom: 22px; }
+  h2 { color: var(--zelena); font-size: 19px; margin: 0 0 8px; }
+  h2.dalsi { margin-top: 22px; }
+  ul { padding-left: 22px; margin: 6px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--zelena); }
+  code { background: #ecf2ec; padding: 1px 5px; border-radius: 4px; font-size: 14px; overflow-wrap: anywhere; }
+  footer { max-width: 760px; margin: 0 auto; padding: 0 24px 40px; color: var(--slaby); font-size: 14px; }
+  @media (max-width: 560px) {
+    .hlava { flex-direction: column; align-items: flex-start; gap: 12px; padding: 24px 18px; }
+    .hlava img { width: 64px; height: 64px; }
+    .hlava h1 { font-size: 26px; }
+    main { padding: 18px 12px; }
+    section { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="hlava">
+    <img src="ikona.png" alt="Ikona aplikace Pokladna Květiny">
+    <div>
+      <h1>Pokladna Květiny</h1>
+      <p>Pokladní aplikace pro Android pro malou prodejnu</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section lang="cs">
+  <h2>O aplikaci</h2>
+  <p>Pokladna Květiny je pokladní aplikace pro telefon s Androidem, vytvořená na míru pro květinářství. Data se ukládají v telefonu. Aplikace není veřejně nabízena ke stažení.</p>
+  <ul>
+    <li>prodej, doklady, storna a tisk účtenek,</li>
+    <li>evidence tržeb (EET),</li>
+    <li>slevy a dárkové poukazy,</li>
+    <li>denní a měsíční uzávěrky,</li>
+    <li>automatické zálohy na paměťovou kartu nebo do vlastního Google Disku uživatele a obnova dat.</li>
+  </ul>
+
+  <h2 class="dalsi">Proč aplikace žádá přístup k účtu Google</h2>
+  <p>Připojení účtu Google je dobrovolné a slouží jen k <strong>zálohování dat pokladny do Google Disku uživatele</strong>. Aplikace žádá k Disku jediné oprávnění <code>drive.file</code>, takže pracuje pouze se soubory, které sama vytvořila: ukládá zálohy do složky „Pokladna – zálohy“ a uzávěrky do složky „Pokladna – uzávěrky“ a při obnově zálohy stahuje. K ostatním souborům na Disku přístup nemá a autorovi aplikace se žádná data neodesílají.</p>
+  <p>Podrobnosti: <a href="ochrana-soukromi.html">Zásady ochrany soukromí</a></p>
+</section>
+
+<section lang="en">
+  <h2>About (English)</h2>
+  <p>Pokladna Květiny is a point-of-sale application for Android phones, custom-made for a flower shop. It handles sales, receipts, refunds, statutory sales reporting in the Czech Republic (EET), discounts, gift vouchers and daily and monthly reports. Data is stored on the phone. The application is not publicly offered for download.</p>
+  <p><strong>Why Google account access is requested:</strong> connecting a Google account is optional and is used only to <strong>back up the application’s data to the user’s own Google Drive</strong>. The only Drive scope requested is <code>drive.file</code>, so the application can only access files it created itself. It uploads backups to a “Pokladna – zálohy” folder and reports to a “Pokladna – uzávěrky” folder, and downloads backups when restoring. It cannot access any other files, and no data is sent to the developer.</p>
+  <p>Details: <a href="ochrana-soukromi.html#en">Privacy Policy</a></p>
+</section>
+</main>
+
+<footer>
+  Pokladna Květiny · autor Roman Kučaba, IČO 87422948 · <a href="mailto:kucaba.roman@gmail.com">kucaba.roman@gmail.com</a> ·
+  <a href="ochrana-soukromi.html">Zásady ochrany soukromí / Privacy Policy</a>
+</footer>
+</body>
+</html>
